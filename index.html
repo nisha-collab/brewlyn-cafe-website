@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>
+      Brewlyn Cafe — Sweet Moments Start Here | Gomti Nagar, Lucknow
+    </title>
+    <meta
+      name="description"
+      content="Brewlyn Cafe in Gomti Nagar, Lucknow — premium yet cozy cafe serving Italian, Indian and Chinese cuisine. Perfect for dates, friends and family."
+    />
+    <meta
+      name="keywords"
+      content="Brewlyn Cafe, cafe Lucknow, Gomti Nagar cafe, coffee Lucknow, romantic cafe Lucknow"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo.png" />
+    <link rel="apple-touch-icon" href="images/logo.png" />
+  </head>
+  <body>
+    <nav id="nav">
+      <a href="#" class="logo">
+        <img src="images/logo.png" alt="Brewlyn Cafe Logo" />
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#dishes">Menu</a></li>
+        <li><a href="#coffee">Coffee</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#insta">Gallery</a></li>
+        <li><a href="#footer">Contact</a></li>
+      </ul>
+
+      <a href="tel:+919876543210" class="nav-cta">Reserve a Table</a>
+
+      <button class="hamburger" onclick="toggleNav()" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <div class="mnav" id="mn">
+      <button class="mnclose" onclick="toggleNav()">✕</button>
+      <a href="#dishes" onclick="toggleNav()">Menu</a>
+      <a href="#coffee" onclick="toggleNav()">Coffee</a>
+      <a href="#about" onclick="toggleNav()">About</a>
+      <a href="#insta" onclick="toggleNav()">Gallery</a>
+      <a href="#footer" onclick="toggleNav()">Contact</a>
+      <a
+        href="tel:+919876543210"
+        class="btn-p"
+        onclick="toggleNav()"
+        style="margin-top: 0.5rem"
+        >Reserve a Table</a
+      >
+    </div>
+
+    <section id="hero">
+      <div class="hero-content">
+        <div class="hlabel"><h3>Lucknow’s Finest Café</h3></div>
+        <h1 class="htitle">Sweet Moments<br />Start at <em>Brewlyn.</em></h1>
+        <p class="hsub">
+          <strong>More Than a Cafe, It’s a Vibe</strong>
+        </p>
+        <div class="hbtns">
+          <a href="#dishes" class="btn-p">Explore Menu</a>
+          <a href="tel:+919876543210" class="btn-o">Reserve a Table</a>
+        </div>
+        <div class="hstats">
+          <div>
+            <span class="snum">3+</span><span class="slbl">Cuisines</span>
+          </div>
+          <div>
+            <span class="snum">50+</span><span class="slbl">Dishes</span>
+          </div>
+          <div>
+            <span class="snum">4.8★</span><span class="slbl">Rating</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="himgw">
+        <img
+          class="himgm"
+          src="./images/p18.png"
+          alt="Premium coffee at Brewlyn Cafe"
+          loading="eager"
+        />
+        <div class="hbadge">
+          <span class="bi">☕</span>
+          <div class="bt"><strong>The Brewlyn Experience</strong></div>
+        </div>
+        <div class="htag">🌹 Moments Over Meals</div>
+      </div>
+    </section>
+
+    <div id="feats">
+      <div class="fi">
+        <div class="fc rv">
+          <div class="fic">🌿</div>
+          <div class="ft">
+            <h3>Fresh Ingredients</h3>
+            <p>Locally sourced, seasonally inspired produce for every dish.</p>
+          </div>
+        </div>
+        <div class="fc rv" style="transition-delay: 0.13s">
+          <div class="fic">☕</div>
+          <div class="ft">
+            <h3>Brewed with Care</h3>
+            <p>Rich, smooth flavors crafted for every coffee lover.</p>
+          </div>
+        </div>
+        <div class="fc rv" style="transition-delay: 0.26s">
+          <div class="fic">✨</div>
+          <div class="ft">
+            <h3>Cozy Ambience</h3>
+            <p>Warm lighting, plush seating — perfect for every occasion.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="dishes">
+      <div class="dh rv">
+        <p class="section-tag">Our Signature Dishes</p>
+        <h2 class="stitle">A World of <em>Flavours</em></h2>
+        <p class="ssub">
+          Three cuisines, one unforgettable table. Italy called. China agreed.
+          Lucknow approved.
+        </p>
+      </div>
+      <div class="dg">
+        <div class="dc rv" style="transition-delay: 0.05s">
+          <div class="diw">
+            <img
+              src="./images/italian.png"
+              alt="Italian Pizza"
+              loading="lazy"
+            />
+          </div>
+          <div class="db">
+            <div class="dtag">Italian Delight</div>
+            <h3 class="dname">Wood-Fired Classics</h3>
+            <p class="ddesc">
+              Freshly baked pizzas, creamy pasta, and classic Italian favorites
+              made with love and everyday goodness.
+            </p>
+            <a href="#" class="dex"
+              >Explore
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+              >
+                <path d="M5 12h14M12 5l7 7-7 7" /></svg
+            ></a>
+          </div>
+        </div>
+
+        <div class="dc rv" style="transition-delay: 0.15s">
+          <div class="diw">
+            <img
+              src="./images/indian.png"
+              alt="Indian Paneer Dish"
+              loading="lazy"
+            />
+          </div>
+          <div class="db">
+            <div class="dtag">Indian Flavours</div>
+            <h3 class="dname">Royal North Indian</h3>
+            <p class="ddesc">
+              Rich curries, soft paneer specialties, and perfectly grilled
+              paneer tikka for every craving.
+            </p>
+            <a href="#" class="dex"
+              >Explore
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+              >
+                <path d="M5 12h14M12 5l7 7-7 7" /></svg
+            ></a>
+          </div>
+        </div>
+
+        <div class="dc rv" style="transition-delay: 0.25s">
+          <div class="diw">
+            <img
+              src="./images/chinese.png"
+              alt="Chinese Noodles"
+              loading="lazy"
+            />
+          </div>
+          <div class="db">
+            <div class="dtag">Chinese Special</div>
+            <h3 class="dname">Wok-Tossed Wonders</h3>
+            <p class="ddesc">
+              Indo-Chinese favourites — fiery Manchurian, silky hakka noodles,
+              and crispy dim sums made with the freshest sauces.
+            </p>
+            <a href="#" class="dex"
+              >Explore
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+              >
+                <path d="M5 12h14M12 5l7 7-7 7" /></svg
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="coffee">
+      <div class="ciw rvl">
+        <div class="cibg"></div>
+        <img
+          class="cim"
+          src="./images/coffee.png"
+          alt="Handcrafted coffee at Brewlyn"
+          loading="lazy"
+        />
+        <div class="cf2">
+          <span class="num">12+</span>
+          <span class="lbl">Beverage<br />Options</span>
+        </div>
+      </div>
+
+      <div class="rvr">
+        <p class="section-tag lined">made to sip & smile</p>
+        <h2 class="stitle">Coffee Time at<br /><em> Brewlyn</em></h2>
+        <p class="ssub">
+          At Brewlyn, every cup is made fresh and served warm — simple,
+          comforting, and meant to be enjoyed together.
+        </p>
+        <div class="cfts">
+          <div class="cfi">Hot & Cold Coffee Varieties</div>
+          <div class="cfi">Creamy Shakes & Refreshing Drinks</div>
+          <div class="cfi">Freshly Brewed Chai</div>
+          <div class="cfi">Drinks for Every Age & Every Mood</div>
+        </div>
+        <a href="#" class="dex"
+          >Explore
+          <svg
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.5"
+          >
+            <path d="M5 12h14M12 5l7 7-7 7" /></svg
+        ></a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="aiw rvl">
+        <img
+          class="ai1"
+          src="./images/p17.png"
+          alt="Brewlyn Cafe interior"
+          loading="lazy"
+        />
+        <img
+          class="ai2"
+          src="./images/p16.png"
+          alt="Cafe dessert"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="rvr">
+        <p class="section-tag lined">Our Story</p>
+        <h2 class="stitle">More Than a Cafe,<br />It’s a <em>Feeling</em></h2>
+        <p class="ssub">
+          Brewlyn was born with one dream — to give Lucknow a space where
+          premium dining doesn’t ask you to choose between your heart and your
+          wallet.
+        </p>
+        <div class="aq">
+          “We didn’t build a restaurant. We built a living room that belongs to
+          all of Lucknow.”
+        </div>
+        <div class="pills">
+          <span class="pill">🌹 Date Nights</span>
+          <span class="pill">👪 Family Dining</span>
+          <span class="pill">📸 Instagram-worthy</span>
+          <span class="pill">☕ Coffee Rituals</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="insta">
+      <div class="insta-hd rv">
+        <p class="section-tag">Follow Our Story</p>
+        <h2 class="stitle">Life at <em>Brewlyn</em></h2>
+      </div>
+
+      <div class="insta-box rv" style="transition-delay: 0.1s">
+        <div class="insta-topbar">
+          <div class="insta-brand">
+            <div class="insta-avatar">☕</div>
+            <div class="insta-info">
+              <h4>@brewlyn_cafe</h4>
+              <span>Brewlyn Cafe | Coffee Lovers</span>
+            </div>
+          </div>
+          <a href="https://www.instagram.com/brewlyn_cafe/" class="insta-follow"
+            >Follow Us</a
+          >
+        </div>
+
+        <div class="insta-grid">
+          <div class="ig-item">
+            <img src="./images/p18.png" alt="Coffee art" />
+            <div class="ig-overlay"><span>❤️</span></div>
+          </div>
+          <div class="ig-item">
+            <img src="./images/p6.jpeg" alt="Pizza" />
+            <div class="ig-overlay"><span>❤️</span></div>
+          </div>
+          <div class="ig-item">
+            <img src="./images/p13.jpeg" alt="Ambience" />
+            <div class="ig-overlay"><span>❤️</span></div>
+          </div>
+          <div class="ig-item">
+            <img src="./images/p16.png" alt="Latte" />
+            <div class="ig-overlay"><span>❤️</span></div>
+          </div>
+          <div class="ig-item">
+            <img src="./images/p17.png" alt="Dessert" />
+            <div class="ig-overlay"><span>❤️</span></div>
+          </div>
+          <div class="ig-item">
+            <img src="./images/p15.png" alt="Indian" />
+            <div class="ig-overlay"><span>❤️</span></div>
+          </div>
+        </div>
+
+        <div class="insta-footer">
+          <p class="insta-caption">
+            <strong>brewlyncafe</strong> Sip slowly. Stay long. #BrewlynCafe
+          </p>
+          <a href="https://www.instagram.com/brewlyn_cafe/" class="insta-open"
+            >Open Instagram →</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <footer id="footer">
+      <div class="footer-top">
+        <div class="footer-map-wrap">
+          <div class="map-pin-label">📍 Find Us Here</div>
+          <iframe
+            title="Location"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.4!2d80.9997!3d26.8560!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399bfdc5555555%3A0x0!2sVibhav%20Khand%2C%20Gomti%20Nagar%2C%20Lucknow%2C%20Uttar%20Pradesh%20226010!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+            allowfullscreen=""
+            loading="lazy"
+          ></iframe>
+        </div>
+
+        <div class="footer-info">
+          <div>
+            <a href="#" class="fl">Brew<span>lyn</span></a>
+            <p class="footer-tagline">A premium cafe experience in Lucknow.</p>
+          </div>
+
+          <div class="fcol">
+            <h5>Visit Us</h5>
+            <ul>
+              <li>📍 4/4898 Vibhav Khand, Lucknow</li>
+            </ul>
+          </div>
+
+          <div class="fcol">
+            <h5>Contact</h5>
+            <ul>
+              <li>📞 <a href="tel:+919793868927">+91 9793868927</a></li>
+              <li>📞 <a href="tel:+918707295220">+91 8707295220</a></li>
+              <li>
+                📧
+                <a href="mailto:cafebrewlyn@gmail.com">cafebrewlyn@gmail.com</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="fcol">
+            <h5>Hours</h5>
+            <ul>
+              <li>🌅 Mon – Fri: 10 AM – 11 PM</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="fbot">
+        <span>© 2025 Brewlyn Cafe, Lucknow.</span>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
